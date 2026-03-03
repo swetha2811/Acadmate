@@ -1,0 +1,116 @@
+<resources>
+    <string name="app_name">AcadeMate</string>
+    
+    <!-- Splash Screen -->
+    <string name="app_tagline">Your Academic Assistant</string>
+    
+    <!-- Onboarding -->
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="get_started">Get Started</string>
+    
+    <!-- Onboarding - Smart Timetable -->
+    <string name="onboarding_timetable_title">Smart Timetable</string>
+    <string name="onboarding_timetable_desc">Never miss a class again. Your schedule automatically syncs and adapts to changes in real-time.</string>
+    
+    <!-- Onboarding - Attendance Tracker -->
+    <string name="onboarding_attendance_title">Attendance Tracker</string>
+    <string name="onboarding_attendance_desc">Keep track of your attendance effortlessly. Get alerts when you\'re running low on percentage.</string>
+    
+    <!-- Onboarding - AI Study Assistant -->
+    <string name="onboarding_ai_title">AI Study Assistant</string>
+    <string name="onboarding_ai_desc">Get instant help with assignments, summarize notes, and prepare for exams with your personal AI tutor.</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue your academic journey</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="toggle_password">Toggle password visibility</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="log_in">Log In</string>
+    <string name="or_continue_with">Or continue with</string>
+    <string name="no_account">Don\u2019t have an account?</string>
+    <string name="sign_up">Sign Up</string>
+
+    <!-- Sign Up Screen -->
+    <string name="create_account">Create Account</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_course">Course / Program</string>
+    <string name="terms_text">By creating an account, you agree to our Terms of Service and Privacy Policy.</string>
+    <string name="back">Back</string>
+
+    <!-- Welcome Home Screen -->
+    <string name="welcome_title">Welcome to AcadeMate</string>
+    <string name="welcome_subtitle">Your academic journey starts here. Let\u2019s achieve great things together!</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="dashboard_greeting">Happy Learning, Swetha!</string>
+    <string name="today_classes">Today\u2019s Classes</string>
+    <string name="view_all">View All</string>
+    <string name="upcoming_deadlines">Upcoming Deadlines</string>
+    <string name="pending_count">2 Pending</string>
+    <string name="attendance_alert">Attendance Alert</string>
+    <string name="class1_time">09:00  -  10:00</string>
+    <string name="class1_name">Data Structures</string>
+    <string name="class1_room">LH-101</string>
+    <string name="class2_time">11:00  -  12:00</string>
+    <string name="class2_name">Database Systems</string>
+    <string name="class2_room">Lab-2</string>
+    <string name="deadline1_title">Binary Trees Implementation</string>
+    <string name="deadline2_title">SQL Queries Practice</string>
+    <string name="subject_tag">Database Systems</string>
+    <string name="due_date1">Due  2024-11-18</string>
+    <string name="due_date2">Due  2024-11-18</string>
+    <string name="alert_percent">73 %</string>
+    <string name="alert_subject">Database Systems</string>
+    <string name="alert_message">Below  75% requirement</string>
+
+    <!-- Bottom Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_timetable">Timetable</string>
+    <string name="nav_subjects">Subjects</string>
+    <string name="nav_attendance">Attendance</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Subject Detail -->
+    <string name="subject_detail_attendance">Attendance</string>
+    <string name="subject_detail_pending">Pending Tasks</string>
+    <string name="subject_detail_exams">Exams</string>
+    <string name="tab_overview">overview</string>
+    <string name="tab_assignments">assignments</string>
+    <string name="tab_practicals">practicals</string>
+    <string name="tab_exams">exams</string>
+    <string name="tab_notes">notes</string>
+    <string name="assignment_title_1">Binary Trees Implementation</string>
+    <string name="assignment_due_1">Due  2024-11-15</string>
+    <string name="priority_high">High</string>
+    <string name="coming_soon">No content yet</string>
+
+    <!-- Profile -->
+    <string name="profile_section">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="save_changes">Save Changes</string>
+
+    <!-- Files / Attachments -->
+    <string name="attach_file">+ Attach File</string>
+    <string name="open_file">Open File</string>
+    <string name="files_to_check">Files to Check</string>
+    <string name="no_files">No files attached</string>
+
+    <!-- Overview Tab -->
+    <string name="recent_assignments">Recent Assignments</string>
+    <string name="recent_practicals">Recent Practicals</string>
+    <string name="upcoming_exams">Upcoming Exams</string>
+    <string name="recent_notes">Recent Notes</string>
+
+    <!-- Detail dialogs -->
+    <string name="mark_done">Mark as Done</string>
+    <string name="mark_undone">Mark as Incomplete</string>
+    <string name="no_description">No description provided.</string>
+    <string name="reference_link">Reference Link</string>
+
+    <!-- Attendance -->
+    <string name="not_started">Not started</string>
+</resources>

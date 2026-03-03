@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stopwatch – Study Timer icon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Crown / top bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M15,1H9v2h6V1z"/>
+    <!-- Stem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M11,4h2v2h-2z"/>
+    <!-- Right button -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M19.03,6.68l-1.42,-1.42 -1.45,1.45 1.42,1.42 1.45,-1.45z"/>
+    <!-- Circle body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,6a8,8 0,1 0,0 16A8,8 0,0 0,12 6z
+                          M12,20a6,6 0,1 1,0,-12A6,6 0,0 1,12 20z"/>
+    <!-- Clock hand pointing to ~10:10 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12.5,9H11v6l3.25,1.95 0.75,-1.23 -2.5,-1.49V9z"/>
+</vector>

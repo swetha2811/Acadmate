@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp"
+    android:paddingBottom="32dp">
+
+    <!-- Drag handle -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="20dp"
+        android:background="#E5E7EB"/>
+
+    <!-- Title + Close -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp">
+        <TextView
+            android:id="@+id/tvDetailPracticalTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toStartOf="@+id/btnClosePracticalDetail"
+            android:layout_centerVertical="true"
+            android:text="Practical"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1A1A1A"/>
+        <ImageView
+            android:id="@+id/btnClosePracticalDetail"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_close"
+            android:padding="4dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="Close"/>
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/tvDetailPracticalLabNum"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lab â€”"
+        android:textSize="13sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Description -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Description"
+        android:textSize="12sp"
+        android:textColor="#1DBBA0"
+        android:layout_marginBottom="6dp"/>
+    <TextView
+        android:id="@+id/tvDetailPracticalDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No description provided."
+        android:textSize="14sp"
+        android:textColor="#374151"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Submission Date -->
+    <TextView
+        android:id="@+id/tvDetailPracticalSubmission"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Submission: â€”"
+        android:textSize="13sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Reference Link -->
+    <LinearLayout
+        android:id="@+id/rowDetailPracticalLink"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_assignment_card"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone">
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_link"
+            android:tint="#1DBBA0"
+            android:contentDescription="Link"/>
+        <TextView
+            android:id="@+id/tvDetailPracticalLink"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="10dp"
+            android:textSize="13sp"
+            android:textColor="#1DBBA0"
+            android:ellipsize="end"
+            android:maxLines="1"/>
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_chevron_right"
+            android:tint="#9CA3AF"
+            android:contentDescription="Open"/>
+    </LinearLayout>
+
+    <!-- Attached file -->
+    <LinearLayout
+        android:id="@+id/rowDetailPracticalFile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_assignment_card"
+        android:padding="12dp"
+        android:layout_marginBottom="20dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone">
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_file"
+            android:tint="#1DBBA0"
+            android:contentDescription="File"/>
+        <TextView
+            android:id="@+id/tvDetailPracticalFileName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="10dp"
+            android:textSize="13sp"
+            android:textColor="#1DBBA0"
+            android:ellipsize="end"
+            android:maxLines="1"/>
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_chevron_right"
+            android:tint="#9CA3AF"
+            android:contentDescription="Open"/>
+    </LinearLayout>
+
+    <!-- Mark done -->
+    <TextView
+        android:id="@+id/btnDetailPracticalToggleDone"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:gravity="center"
+        android:text="Mark as Done"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:background="@drawable/bg_btn_green"
+        android:clickable="true"
+        android:focusable="true"/>
+
+</LinearLayout>
+

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Calendar with a small clock overlay – Timetable icon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Calendar body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,3h-1V1h-2v2H7V1H5v2H4C2.9,3 2,3.9 2,5v16a2,2 0,0 0,2 2h16a2,2 0,0 0,2,-2V5A2,2 0,0 0,20,3zM20,21H4V8h16V21z"/>
+    <!-- Grid dots (day cells) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M9,10H7v2h2V10zM13,10H11v2h2V10zM17,10H15v2h2V10zM9,14H7v2h2V14zM13,14H11v2h2V14z"/>
+    <!-- Small clock circle bottom-right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M17,14.5a2.5,2.5 0,1 1,0 5,2.5 2.5,0 0,1 0,-5zM17,15.5a1.5,1.5 0,1 0,0 3,1.5 1.5,0 0,0 0,-3z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M17.3,16.3h-0.6v1.1l0.8,0.5 0.3,-0.5 -0.5,-0.3V16.3z"/>
+</vector>

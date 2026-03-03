@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_assignment_card"
+    android:padding="16dp">
+
+    <!-- Title + Tag row -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tvNoteTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"/>
+
+        <TextView
+            android:id="@+id/tvNoteTag"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="#6B7280"
+            android:background="@drawable/bg_tag_badge"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="3dp"
+            android:paddingBottom="3dp"/>
+    </RelativeLayout>
+
+    <!-- Content preview -->
+    <TextView
+        android:id="@+id/tvNotePreview"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:textSize="13sp"
+        android:textColor="@color/text_secondary"
+        android:maxLines="2"
+        android:ellipsize="end"/>
+
+    <!-- Date row with clock icon -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="8dp">
+
+        <ImageView
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:src="@drawable/ic_clock_small"
+            android:contentDescription="Date"/>
+
+        <TextView
+            android:id="@+id/tvNoteDate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:textSize="12sp"
+            android:textColor="@color/text_secondary"/>
+
+        <!-- Attachment indicator -->
+        <ImageView
+            android:id="@+id/ivNoteAttachment"
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:src="@drawable/ic_file"
+            android:tint="#1DBBA0"
+            android:visibility="gone"
+            android:contentDescription="Has attachment"/>
+        <TextView
+            android:id="@+id/tvNoteAttachLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="3dp"
+            android:text="file"
+            android:textSize="11sp"
+            android:textColor="#1DBBA0"
+            android:visibility="gone"/>
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,60 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Acadmate" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_green</item>
+        <item name="colorPrimaryVariant">@color/primary_green_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor" tools:targetApi="21">@color/background_dark</item>
+        <item name="android:navigationBarColor">@color/background_dark</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+
+    <!-- White splash theme — no flash of color before layout loads -->
+    <style name="Theme.Acadmate.Splash" parent="Theme.Acadmate">
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+    </style>
+
+    <!-- ── Scientific Calculator button styles ───────────────────────────── -->
+    <style name="CalcBtnBase">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:layout_margin">3dp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="CalcNumBtn" parent="CalcBtnBase">
+        <item name="android:background">#2D3240</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+    <style name="CalcOpBtn" parent="CalcBtnBase">
+        <item name="android:background">#1E3A2F</item>
+        <item name="android:textColor">@color/primary_green</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="CalcEqBtn" parent="CalcBtnBase">
+        <item name="android:background">@color/primary_green</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="CalcAcBtn" parent="CalcBtnBase">
+        <item name="android:background">#3A1F1F</item>
+        <item name="android:textColor">#FF6B6B</item>
+    </style>
+
+    <style name="CalcSciBtn" parent="CalcBtnBase">
+        <item name="android:background">#232838</item>
+        <item name="android:textColor">#9BB5CC</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+</resources>

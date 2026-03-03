@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp"
+    android:paddingBottom="32dp">
+
+    <!-- Drag handle -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="20dp"
+        android:background="#E5E7EB"/>
+
+    <!-- Title + Close -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp">
+        <TextView
+            android:id="@+id/tvDetailNoteTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toStartOf="@+id/btnCloseNoteDetail"
+            android:layout_centerVertical="true"
+            android:text="Note"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1A1A1A"/>
+        <ImageView
+            android:id="@+id/btnCloseNoteDetail"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_close"
+            android:padding="4dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="Close"/>
+    </RelativeLayout>
+
+    <!-- Topic -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Topic"
+        android:textSize="12sp"
+        android:textColor="#1DBBA0"
+        android:layout_marginBottom="6dp"/>
+    <TextView
+        android:id="@+id/tvDetailNoteTopic"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="â€”"
+        android:textSize="14sp"
+        android:textColor="#374151"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Content -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Content"
+        android:textSize="12sp"
+        android:textColor="#1DBBA0"
+        android:layout_marginBottom="6dp"/>
+    <TextView
+        android:id="@+id/tvDetailNoteContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No content."
+        android:textSize="14sp"
+        android:textColor="#374151"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Date -->
+    <TextView
+        android:id="@+id/tvDetailNoteDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="12sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Attached File -->
+    <LinearLayout
+        android:id="@+id/rowDetailNoteFile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_assignment_card"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone">
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_file"
+            android:tint="#1DBBA0"
+            android:contentDescription="File"/>
+        <TextView
+            android:id="@+id/tvDetailNoteFileName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="10dp"
+            android:textSize="13sp"
+            android:textColor="#1DBBA0"
+            android:ellipsize="end"
+            android:maxLines="1"/>
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_chevron_right"
+            android:tint="#9CA3AF"
+            android:contentDescription="Open"/>
+    </LinearLayout>
+
+</LinearLayout>
+

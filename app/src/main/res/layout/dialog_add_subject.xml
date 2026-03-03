@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:paddingStart="20dp"
+    android:paddingEnd="20dp"
+    android:paddingBottom="32dp">
+
+    <!-- Drag handle -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="16dp"
+        android:background="#E5E7EB" />
+
+    <!-- Header -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:text="Add New Subject"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1A1A1A" />
+
+        <ImageView
+            android:id="@+id/btnCloseAddSubject"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_close"
+            android:padding="4dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="Close" />
+    </RelativeLayout>
+
+    <!-- Subject Name -->
+    <EditText
+        android:id="@+id/etSubjectName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Subject Name"
+        android:textColorHint="#9CA3AF"
+        android:textSize="15sp"
+        android:textColor="#1A1A1A"
+        android:background="@null"
+        android:paddingBottom="10dp"
+        android:inputType="textCapWords"
+        android:imeOptions="actionNext" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E5E7EB"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Code + Credits row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <!-- Subject Code -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:orientation="vertical"
+            android:layout_marginEnd="12dp">
+
+            <EditText
+                android:id="@+id/etSubjectCode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Code (e.g. CS3...)"
+                android:textColorHint="#9CA3AF"
+                android:textSize="15sp"
+                android:textColor="#1A1A1A"
+                android:background="@null"
+                android:paddingBottom="10dp"
+                android:inputType="textCapCharacters"
+                android:imeOptions="actionNext" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E5E7EB" />
+        </LinearLayout>
+
+        <!-- Credits -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Credits"
+                android:textSize="11sp"
+                android:textColor="#6B7280"
+                android:layout_marginBottom="2dp" />
+
+            <EditText
+                android:id="@+id/etCredits"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="3"
+                android:textSize="15sp"
+                android:textColor="#1A1A1A"
+                android:background="@null"
+                android:paddingBottom="10dp"
+                android:inputType="number"
+                android:imeOptions="actionNext" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E5E7EB" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Subject Type label -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Subject Type"
+        android:textSize="13sp"
+        android:textColor="#6B7280"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Subject Type Toggle -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/btnTypeTheory"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Theory"
+            android:gravity="center"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/bg_day_active"
+            android:layout_marginEnd="8dp"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/btnTypePractical"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Practical"
+            android:gravity="center"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:textSize="13sp"
+            android:textColor="@color/text_secondary"
+            android:background="@drawable/bg_day_inactive"
+            android:layout_marginEnd="8dp"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/btnTypeMixed"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Mixed"
+            android:gravity="center"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:textSize="13sp"
+            android:textColor="@color/text_secondary"
+            android:background="@drawable/bg_day_inactive"
+            android:clickable="true"
+            android:focusable="true" />
+    </LinearLayout>
+
+    <!-- Classes/Week + Duration row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <!-- Classes/Week -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginEnd="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Classes / Week"
+                android:textSize="11sp"
+                android:textColor="#6B7280"
+                android:layout_marginBottom="2dp" />
+
+            <EditText
+                android:id="@+id/etClassesPerWeek"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="3"
+                android:textSize="15sp"
+                android:textColor="#1A1A1A"
+                android:background="@null"
+                android:paddingBottom="10dp"
+                android:inputType="number"
+                android:imeOptions="actionNext" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E5E7EB" />
+        </LinearLayout>
+
+        <!-- Classes per Day -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Classes / Day"
+                android:textSize="11sp"
+                android:textColor="#6B7280"
+                android:layout_marginBottom="2dp" />
+
+            <EditText
+                android:id="@+id/etClassesPerDay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1"
+                android:textSize="15sp"
+                android:textColor="#1A1A1A"
+                android:background="@null"
+                android:paddingBottom="10dp"
+                android:inputType="number"
+                android:imeOptions="actionNext" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E5E7EB" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Min Attendance % -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Min Attendance %"
+        android:textSize="11sp"
+        android:textColor="#6B7280"
+        android:layout_marginBottom="2dp" />
+
+    <EditText
+        android:id="@+id/etMinAttendance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="75"
+        android:textSize="15sp"
+        android:textColor="#1A1A1A"
+        android:background="@null"
+        android:paddingBottom="10dp"
+        android:inputType="number"
+        android:imeOptions="actionDone" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E5E7EB"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Semester Estimate Card -->
+    <LinearLayout
+        android:id="@+id/cardSemesterEstimate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#F0FDF4"
+        android:padding="14dp"
+        android:layout_marginBottom="20dp">
+
+        <!-- Title -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📊"
+                android:textSize="14sp"
+                android:layout_marginEnd="6dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Semester Estimate"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#15803D" />
+        </LinearLayout>
+
+        <!-- Total classes row -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:text="Total classes (~24 weeks)"
+                android:textSize="12sp"
+                android:textColor="#374151" />
+
+            <TextView
+                android:id="@+id/tvTotalClasses"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:text="72"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#15803D" />
+        </RelativeLayout>
+
+        <!-- Min classes row -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:text="Min classes to attend"
+                android:textSize="12sp"
+                android:textColor="#374151" />
+
+            <TextView
+                android:id="@+id/tvMinClasses"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:text="54"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#15803D" />
+        </RelativeLayout>
+
+        <!-- Attendance progress bar -->
+        <ProgressBar
+            android:id="@+id/estimateProgressBar"
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+            android:progress="75"
+            android:progressBackgroundTint="#BBF7D0"
+            android:progressTint="@color/primary_green" />
+    </LinearLayout>
+
+    <!-- Add Subject Button -->
+    <Button
+        android:id="@+id/btnAddSubject"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Continue to Schedule"
+        android:textSize="15sp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:background="@drawable/bg_btn_green"
+        android:stateListAnimator="@null" />
+
+</LinearLayout>

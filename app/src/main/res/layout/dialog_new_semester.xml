@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:paddingStart="20dp"
+    android:paddingEnd="20dp"
+    android:paddingBottom="32dp">
+
+    <!-- Drag handle -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="16dp"
+        android:background="#E5E7EB" />
+
+    <!-- Header: title + close -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:text="New Semester"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1A1A1A" />
+
+        <ImageView
+            android:id="@+id/btnCloseNewSemester"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_close"
+            android:padding="4dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="Close" />
+    </RelativeLayout>
+
+    <!-- Semester Name Field -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Semester Name"
+        android:textSize="13sp"
+        android:textColor="#6B7280"
+        android:layout_marginBottom="6dp" />
+
+    <EditText
+        android:id="@+id/etSemesterName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="e.g. Semester 6"
+        android:textColorHint="#9CA3AF"
+        android:textSize="16sp"
+        android:textColor="#1A1A1A"
+        android:background="@null"
+        android:paddingBottom="10dp"
+        android:inputType="text"
+        android:imeOptions="actionNext"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1.5dp"
+        android:background="#E5E7EB"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Start + End Date row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <!-- Start Date -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginEnd="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Start Date"
+                android:textSize="13sp"
+                android:textColor="#6B7280"
+                android:layout_marginBottom="6dp" />
+
+            <LinearLayout
+                android:id="@+id/btnPickStartDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:clickable="true"
+                android:focusable="true">
+
+                <TextView
+                    android:id="@+id/tvStartDate"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="dd-mm-yyyy"
+                    android:textSize="15sp"
+                    android:textColor="#9CA3AF"
+                    android:paddingBottom="10dp" />
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/ic_calendar_small"
+                    android:contentDescription="Pick start date"
+                    app:tint="#6B7280" />
+            </LinearLayout>
+
+            <View
+                android:id="@+id/divStartDate"
+                android:layout_width="match_parent"
+                android:layout_height="1.5dp"
+                android:background="#E5E7EB" />
+        </LinearLayout>
+
+        <!-- End Date -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="End Date"
+                android:textSize="13sp"
+                android:textColor="#6B7280"
+                android:layout_marginBottom="6dp" />
+
+            <LinearLayout
+                android:id="@+id/btnPickEndDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:clickable="true"
+                android:focusable="true">
+
+                <TextView
+                    android:id="@+id/tvEndDate"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="dd-mm-yyyy"
+                    android:textSize="15sp"
+                    android:textColor="#9CA3AF"
+                    android:paddingBottom="10dp" />
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/ic_calendar_small"
+                    android:contentDescription="Pick end date"
+                    app:tint="#6B7280" />
+            </LinearLayout>
+
+            <View
+                android:id="@+id/divEndDate"
+                android:layout_width="match_parent"
+                android:layout_height="1.5dp"
+                android:background="#E5E7EB" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Semester Duration Card (visible only when both dates are picked) -->
+    <LinearLayout
+        android:id="@+id/cardSemDuration"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#F5F3FF"
+        android:padding="14dp"
+        android:layout_marginBottom="14dp"
+        android:visibility="gone">
+
+        <!-- Title row -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="10dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📅"
+                android:textSize="14sp"
+                android:layout_marginEnd="6dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Semester Duration"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#5B21B6" />
+        </LinearLayout>
+
+        <!-- Purple progress bar -->
+        <ProgressBar
+            android:id="@+id/semDurationProgress"
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+            android:progress="50"
+            android:progressBackgroundTint="#DDD6FE"
+            android:progressTint="#7C3AED"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Date range  -->
+        <TextView
+            android:id="@+id/tvSemDateRange"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2026-02-06 → 2026-02-11"
+            android:textSize="13sp"
+            android:textColor="#7C3AED"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Weeks count -->
+        <TextView
+            android:id="@+id/tvSemWeeks"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="~1 weeks"
+            android:textSize="12sp"
+            android:textColor="#8B5CF6" />
+    </LinearLayout>
+
+    <!-- Info box -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#EFF6FF"
+        android:padding="14dp"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Creating a new semester starts a fresh timetable. You can switch back to previous semesters anytime from the dropdown."
+            android:textSize="12sp"
+            android:textColor="#1D4ED8"
+            android:lineSpacingMultiplier="1.4" />
+    </LinearLayout>
+
+    <!-- Create Semester button -->
+    <Button
+        android:id="@+id/btnCreateSemester"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Create Semester"
+        android:textSize="15sp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:background="@drawable/bg_btn_green"
+        android:stateListAnimator="@null" />
+
+</LinearLayout>

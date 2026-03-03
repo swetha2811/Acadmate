@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="148dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_deadline_card"
+    android:padding="12dp"
+    android:layout_marginEnd="12dp">
+
+    <View
+        android:id="@+id/classCardAccent"
+        android:layout_width="32dp"
+        android:layout_height="3dp"
+        android:background="@color/primary_green"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvClassSubjectName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Data Structures"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:maxLines="2"
+        android:ellipsize="end"/>
+
+    <TextView
+        android:id="@+id/tvClassTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="09:00 – 10:00"
+        android:textSize="11sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/tvClassRoom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Room 301"
+        android:textSize="11sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginTop="2dp"/>
+</LinearLayout>

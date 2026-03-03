@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp"
+    android:paddingBottom="32dp">
+
+    <!-- Drag handle -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="16dp"
+        android:background="#E5E7EB"/>
+
+    <!-- Title + Close -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:text="New Exam"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1A1A1A"/>
+        <ImageView
+            android:id="@+id/btnCloseExam"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_close"
+            android:padding="4dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="Close"/>
+    </RelativeLayout>
+
+    <!-- Type label -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:text="Type"
+        android:textSize="14sp"
+        android:textColor="#6B7280"/>
+
+    <!-- Type toggles -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:id="@+id/btnTypeMid"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:gravity="center"
+            android:text="Mid"
+            android:textSize="13sp"
+            android:textColor="#6B7280"
+            android:background="@drawable/bg_toggle_normal"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <TextView
+            android:id="@+id/btnTypeFinal"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:gravity="center"
+            android:text="Final"
+            android:textSize="13sp"
+            android:textColor="#6B7280"
+            android:background="@drawable/bg_toggle_normal"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <TextView
+            android:id="@+id/btnTypeQuiz"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Quiz"
+            android:textSize="13sp"
+            android:textColor="#6B7280"
+            android:background="@drawable/bg_toggle_normal"
+            android:clickable="true"
+            android:focusable="true"/>
+    </LinearLayout>
+
+    <!-- Date + Time row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- Date with calendar icon -->
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="12dp"
+            android:background="@drawable/bg_field_underline">
+            <EditText
+                android:id="@+id/etExamDate"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_toStartOf="@+id/iconCalendarExam"
+                android:background="@null"
+                android:hint="dd-mm-yyyy"
+                android:textColor="#1A1A1A"
+                android:textColorHint="#9CA3AF"
+                android:textSize="12sp"
+                android:paddingBottom="8dp"
+                android:focusable="false"
+                android:cursorVisible="false"
+                android:inputType="none"/>
+            <ImageView
+                android:id="@+id/iconCalendarExam"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_marginBottom="8dp"
+                android:layout_marginEnd="2dp"
+                android:src="@drawable/ic_calendar"
+                android:tint="#9CA3AF"
+                android:contentDescription="Pick date"
+                android:clickable="true"
+                android:focusable="true"/>
+        </RelativeLayout>
+
+        <!-- Time with clock icon -->
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_field_underline">
+            <EditText
+                android:id="@+id/etExamTime"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_toStartOf="@+id/iconClockExam"
+                android:background="@null"
+                android:hint="--:--"
+                android:textColor="#1A1A1A"
+                android:textColorHint="#9CA3AF"
+                android:textSize="12sp"
+                android:paddingBottom="8dp"
+                android:focusable="false"
+                android:cursorVisible="false"
+                android:inputType="none"/>
+            <ImageView
+                android:id="@+id/iconClockExam"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_marginBottom="8dp"
+                android:layout_marginEnd="2dp"
+                android:src="@drawable/ic_clock_field"
+                android:contentDescription="Pick time"
+                android:clickable="true"
+                android:focusable="true"/>
+        </RelativeLayout>
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/etExamLocation"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_field_underline"
+        android:hint="Location"
+        android:textColor="#1A1A1A"
+        android:textColorHint="#9CA3AF"
+        android:textSize="15sp"
+        android:paddingBottom="8dp"
+        android:inputType="text"
+        android:imeOptions="actionNext"/>
+
+    <EditText
+        android:id="@+id/etExamSyllabus"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_field_underline"
+        android:hint="Syllabus"
+        android:textColor="#1A1A1A"
+        android:textColorHint="#9CA3AF"
+        android:textSize="15sp"
+        android:paddingBottom="8dp"
+        android:inputType="text"/>
+
+    <TextView
+        android:id="@+id/btnSaveExam"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="28dp"
+        android:gravity="center"
+        android:text="Save Exam"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:background="@drawable/bg_btn_green"
+        android:clickable="true"
+        android:focusable="true"/>
+
+</LinearLayout>
